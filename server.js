@@ -13,7 +13,9 @@ connectDB();
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173"
+    ,'post-management-frontend-ten.vercel.app'
+    ],
     methods: ["POST", "GET", "PUT", "DELETE", "PATCH"],
     credentials: true
   })
